@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/tg0825/algorithm#readme",
   "dependencies": {
-    "glob": "^7.1.6"
+    "glob": "^13.0.6"
   }
 }
